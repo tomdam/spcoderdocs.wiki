@@ -1,0 +1,2 @@
+<p>Describer is a feature of SPCoder that allows you to explore the properties of any SharePoint object from SPCoder context. Describer window is by default opened in central dock position. It can be activated by right clicking the item in Context and choosing
+ the <em>Describe</em> option in context menu.</p>
