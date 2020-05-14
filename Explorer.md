@@ -1,0 +1,1 @@
+The Explorer window is similar to solution explorer in Visual studio.
