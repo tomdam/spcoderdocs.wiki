@@ -1,0 +1,1 @@
+Autorun scripts is a feature of SPCoder that allows you to automatically execute some scripts when SPCoder starts.
