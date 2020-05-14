@@ -1,0 +1,1 @@
+SPCoder’s main window contains toolbar with action buttons and several other windows that are arranged in dockable, Visual studio, style. Every window’s position can be set to auto-hide or pinned to any side of the main window.
