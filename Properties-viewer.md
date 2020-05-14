@@ -1,0 +1,1 @@
+<p>Properties viewer is a feature of SPCoder, that allows you to view the properties of any C# object. It uses standard .net properties viewer control.</p>
