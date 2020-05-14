@@ -1,5 +1,5 @@
 * About
-* [Main-window](Main window)
+* [Main window](Main-window)
 * [Plugins](Plugins)
 * Windows
     * [Autorun-scripts](Autorun scripts)
