@@ -1,0 +1,1 @@
+SPCoder’s code editor uses the [Fast Colored TextBox](https://github.com/PavelTorgashov/FastColoredTextBox) control.
