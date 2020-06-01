@@ -5,7 +5,7 @@ SPCoder also contains various useful features like Grid viewer, Properties windo
 
 SPCoder can be extended by creating the new modules, plugins or autorun scripts. You can find more about those in the documentation.
 
-Some of the standard use cases for SPCoder are:
+Some of the standard cases for using SPCoder are:
 * 	Testing and learning C# language features
 * 	Creating project prototypes
 * 	Retreiving the data from various data sources
@@ -22,3 +22,14 @@ It also supports all the other features of C# language, so you can create classe
 ![](https://github.com/tomdam/spcoderdocs/blob/master/imgs/main.PNG)
 
 
+The main motivation for creating the tool like SPCoder was the need for a tool that could directly call SharePoint's object model in a language different than PowerShell. The first version of SPCoder used IronPython instead of C#.
+
+SPCoder contains different modules, so you can easily connect to the following "endpoints":
+* SharePoint on-premise (Server side object model)
+* SharePoint on-premise (Client side object model) - Windows and FBA auth
+* SharePoint online (Client side object model) - Regular user and APP auth
+* Filesystem - get the content of a folder or a drive
+* Github repo - get the content of the repo master branch
+* Web page - download the page and parse it's content
+
+Other modules can be created and added to SPCoder. 
