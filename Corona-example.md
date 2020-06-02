@@ -75,6 +75,7 @@ string myPassword = main.Decrypt("ENCRYPTEDPASSWORD");
 
 main.Connect("https://MYtenant.sharepoint.com/sites/SPCodertest/", "SharePoint Client O365", myUsername ,myPassword);
 //after this we are connected to the SP Online site and have the context (ClientContext) variable available
+//you will also notice that the site has appeared in the Explorer window and you can expand it's subsites and see all the lists and libraries
 
 //prepare the code for creating lists (you can also open the Utils.csx file in SPCoder and execute it instead of the following line)
 execFile("Scripts\\CSharp\\SharePoint\\Utils.csx");
@@ -94,4 +95,72 @@ for(int i = 0; i < headers.Count; i++)
 var list = CreateListWithFields(myFields, web, "Corona", context);
 
 //------------
+```
+Now you can open your SharePoint site in browser and check if the list is created. If everything went fine, you should see the empty list called Corona, with the columns that you were also able to see in GridViewer.
+
+The next step is to insert the data to the list.
+```csharp
+//------------
+//add the data to the list
+//System.Data.DataRow row = table.Rows[0];
+int cnt                 = 0;
+foreach(System.Data.DataRow row in table.Rows)
+{
+    ListItemCreationInformation itemCreateInfo = new ListItemCreationInformation();
+    ListItem oListItem                         = list.AddItem(itemCreateInfo); 
+
+    oListItem["Title"] = row["Country Other"].ToString();
+    
+    for(int i = 0; i < headers.Count; i++)
+    {
+        var header       = headers[i];
+        if (!String.IsNullOrEmpty(row[header].ToString()))
+        {
+            if (header =="#") continue;
+            string internalName = list.Fields.Where(m => m.Title == header.Replace(" ","")).FirstOrDefault().InternalName;
+            if (header != "Country Other" && header != "Continent")
+            {
+                double num = Double.Parse(row[header].ToString());
+                oListItem[internalName] = num; 
+            }
+            else
+            {
+                oListItem[internalName] = row[header].ToString(); 
+            }
+        }
+    }
+    oListItem.Update();
+//we are sending the data to the server after every 50 items for performance reasons
+    if (++cnt % 50 == 0) context.ExecuteQuery();
+}    
+
+context.ExecuteQuery();
+//------------
+```
+After this code is executed, we should be able to see the data in the SharePoint list.
+
+Now, the next step is to create the modern page, add the pie-chart to it and show the Total cases per country on the chart.
+This part of the code uses [OfficeDevPnP CSOM library](https://github.com/pnp/PnP) for easier handling of the modern pages. The library is included in SPCoder, so you don't have to download it yourself.
+```csharp
+using OfficeDevPnP;
+using OfficeDevPnP.Core.Pages;
+//create the page object
+ClientSidePage p = new ClientSidePage(context);
+
+// get a list of possible client side web parts that can be added
+var components = p.AvailableClientSideComponents();
+
+var myWebPart    = components.Where(s => s.ComponentType == 1 && s.Manifest.Contains("QuickChartWebPart")).FirstOrDefault();
+
+CanvasSection cs = new CanvasSection(p, CanvasSectionTemplate.OneColumn, 5);
+p.AddSection(cs);
+
+ClientSideWebPart helloWp = new ClientSideWebPart(myWebPart) { Order = 10 };
+helloWp.PropertiesJson = @"{'data':[{'id':'7CFFD4B0-436E-430D-94C5-A4F9D22DB3FE','label':'','value':'','valueNumber':0}],'type':1,'isInitialState':false,'dataSourceType':1,'listItemOrderBy':0,'selectedListId':'"+list.Id.ToString()+"','selectedLabelFieldName':'Title','selectedValueFieldName':'TotalCases','xAxisLabel':'','yAxisLabel':''}";
+p.AddControl(helloWp, cs.Columns[0]);
+
+//This will save the page to SitePages library
+p.PageTitle  = "Corona Stats page 2";
+p.LayoutType = ClientSidePageLayoutType.Article;
+p.Save("CoronaStats2.aspx");
 ```
