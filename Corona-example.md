@@ -4,7 +4,7 @@ We are going to scrape the data from the page that tracks data about [Coronaviru
 
 Based on that data we will create the SharePoint online list and copy the coronavirus cases data to that List
 
-![Corona list](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/corona2.PNG)
+![Corona list](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/coronaSP.PNG)
 
 At the end, we will crate new modern page with pie-chart that shows the Total cases per country:
 
