@@ -22,7 +22,7 @@ It also supports all the other features of C# language, so you can create classe
 ![](https://github.com/tomdam/spcoderdocs/blob/master/imgs/main.PNG)
 
 
-The main motivation for creating the tool like SPCoder was the need for a tool that could directly call SharePoint's object model in a language different than PowerShell. The first version of SPCoder used IronPython instead of C#.
+The main motivation for creating the tool like SPCoder was the need for a tool that could directly call SharePoint's object model (thus the name **SPCoder**) in a language different than PowerShell. The first version of SPCoder used IronPython instead of C#.
 
 SPCoder contains different modules, so you can easily connect to the following "endpoints":
 * SharePoint on-premise (Server side object model)
