@@ -3,7 +3,7 @@
 The built-in code editor is available, with syntax highlighting and autocomplete features.
 SPCoder also contains various useful features like Grid viewer, Properties window, Describer window, which can be used for inspecting the variables.
 
-SPCoder can be extended by creating the new modules, plugins or autorun scripts. You can find more about those in the documentation.
+SPCoder can be extended by creating the new _modules_, _plugins_ or _autorun scripts_. You can find more about those in the documentation.
 
 Some of the standard cases for using SPCoder are:
 * 	Testing and learning C# language features
