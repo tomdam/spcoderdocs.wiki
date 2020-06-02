@@ -164,3 +164,5 @@ p.PageTitle  = "Corona Stats page 2";
 p.LayoutType = ClientSidePageLayoutType.Article;
 p.Save("CoronaStats2.aspx");
 ```
+
+After this code runs, you should check the SitePages library on your SharePoint online site and look for the CoronaStats2.aspx page. If everything worked fine the page should contain the pie chart with the total corona cases per country.
