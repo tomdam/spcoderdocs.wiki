@@ -2,7 +2,7 @@ In this example we will see how multiple **SPCoder** connectors can be used toge
 We are going to scrape the data from the page that tracks data about [Coronavirus Cases](https://www.worldometers.info/coronavirus/#countries) in different countries. 
 ![Corona](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/corona1.PNG)
 
-Based on that data we will create the SharePoint online list and copy the coronavirus cases data to the List
+Based on that we will create the SharePoint online list and copy the coronavirus cases data to the List
 
 ![Corona list](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/coronaSP.PNG)
 
@@ -73,9 +73,9 @@ Now, since we have the data we want in the DataTable object, we are going to cre
 string myUsername = main.Decrypt("ENCRYPTEDUSERNAME");
 string myPassword = main.Decrypt("ENCRYPTEDPASSWORD");
 
-main.Connect("https://MYtenant.sharepoint.com/sites/SPCodertest/", "SharePoint Client O365", myUsername ,myPassword);
+main.Connect("https://MYtenant.sharepoint.com/sites/SPCodertest/", "SharePoint Client O365", myUsername, myPassword);
 //after this we are connected to the SP Online site and have the context (ClientContext) variable available
-//you will also notice that the site has appeared in the Explorer window and you can expand it's subsites and see all the lists and libraries
+//you will also notice that the site has appeared in the Explorer window and you can expand its subsites and see all the lists and libraries
 
 //prepare the code for creating lists (you can also open the Utils.csx file in SPCoder and execute it instead of the following line)
 execFile("Scripts\\CSharp\\SharePoint\\Utils.csx");
