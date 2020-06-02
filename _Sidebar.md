@@ -1,4 +1,4 @@
-* About
+* [SPCoder](SPCoder)
 * [Main window](Main-window)
 * [Plugins](Plugins)
 * Windows
@@ -9,5 +9,7 @@
     * [Log window](Log-window)
     * [Output window](Output-window)
     * [Properties viewer](Properties-viewer)
+    * [Crypto helper](Crypto-helper)
 * Examples
-    * Example 1
+	* [Welcome example](Welcome-example)
+	* [Corona example](Corona-example)
