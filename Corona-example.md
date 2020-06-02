@@ -1,5 +1,3 @@
-# Corona example
-
 In this example we will see how multiple **SPCoder** connectors can be used together. 
 We are going to scrape the data from the page that tracks data about [Coronavirus Cases](https://www.worldometers.info/coronavirus/#countries) in different countries. 
 ![Corona](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/corona1.PNG)
