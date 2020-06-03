@@ -5,7 +5,7 @@ Properties viewer is a feature of SPCoder that allows you to view the properties
 By default the window is located at the right side of the main screen. 
 
 ### Direct usage
-You can use properties viewer by entering the name of your variable in the text field and clicking the `Get properties` button. If your variable contains items that can be accessed using an intexer, like an array, you can use the Up/Down control to display properties of items.
+You can use properties viewer by entering the name of your variable in the text field and clicking the `Get properties` button. If your variable contains items that can be accessed using an indexer, like an array, you can use the Up/Down indexer control to display its items.
 
 ![Properties 1](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/properties1.PNG)
 
