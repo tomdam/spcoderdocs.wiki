@@ -22,4 +22,6 @@ This file contains some utility code that can be used in your scripts. For insta
 
 This file also contains the definition of `execFile(string path)` function, that can be used if you want to execute a content of script file from file system and definition of `logger` object that can be used to write to SPCoder's logger window.
 
+### Base Plugins
+This file contains the code for registering the SPCoder plugins. By default this code takes all the .csx files from `Scripts\CSharp\Plugins\` folder and executes them. It also contains some utility methods used by some of the plugins. If you want to register your own plugin, you can save the code for plugin in the .csx file in mentioned folder and it will be automatically registered next time you start SPCoder.
 
