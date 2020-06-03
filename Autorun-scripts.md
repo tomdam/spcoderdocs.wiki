@@ -15,7 +15,10 @@ This `#r "System.Windows.Forms"` would add reference to `System.Windows.Forms` a
 
 **Important**: `#r directive must be the first thing that gets executed in roslyn context. If you need to add references to additional assemblies, you need to restart SPCoder application.`
 
+**Note:** You can use `{{WorkingDirectory}}` as a placeholder in your autorun scripts if you need to include the value to current folder and SPCoder will replace that with the path to SPCoder's executable before executing it.
+
 After adding the references, you can execute `using` statements and you can call the code from namespaces you want.
+
 
 ### Base Script
 This file contains some utility code that can be used in your scripts. For instance, here are the definition for some shortcut methods like `print()` and `println()` that can be used instead of `Console.Write()` and `Console.WriteLine()` respectively.
@@ -28,4 +31,11 @@ This file contains the code for registering the SPCoder plugins. By default this
 ### Base AutoConnect Script
 Here you can put the code for connecting to data sources so the next time you start SPCoder it will connect to wanted data source at startup. It can be usefull if you work with one data source often so that you have available data immediately after SPCoder startup. By default this file contains multiple examples on how to connect to File system, Github repo, SharePoint.
 
+## Autorun scripts window
+By default the window is located at the bottom of the main screen. There you can see all the registered autorun scripts, view their code, change their order, delete them and save the autorun configuration. 
 
+![Autorun 1](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/autorun1.PNG)
+
+If you want to save some file as autorun script, you can simply do it with "Save as autorun" menu button:
+
+![Autorun 2](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/autorun2.PNG)
