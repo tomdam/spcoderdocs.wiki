@@ -9,3 +9,17 @@ There are 4 default autorun scripts and users can also add their own. The defaul
 
 ### Base Imports Script
 Used for adding the assembly references to Roslyn execution context. If you want to call code from new assembly, you first need to add the reference to it in this file. It is equivalent to "Add reference" in Visual Studio's solution explorer.
+References can be added by using Roslyn's #r directive. 
+
+This `#r "System.Windows.Forms"` would add reference to `System.Windows.Forms` assembly from GAC. You can also add the reference to assembly by using the path: `#r "C:\Projects\SPCoder\external\EPPlus.dll"`
+
+**Important**: `#r directive must be the first thing that gets executed in roslyn context. If you need to add references to additional assemblies, you need to restart SPCoder application.`
+
+After adding the references, you can execute `using` statements and you can call the code from namespaces you want.
+
+### Base Script
+This file contains some utility code that can be used in your scripts. For instance, here are the definition for some shortcut methods like `print()` and `println()` that can be used instead of `Console.Write()` and `Console.WriteLine()` respectively.
+
+This file also contains the definition of `execFile(string path)` function, that can be used if you want to execute a content of script file from file system and definition of `logger` object that can be used to write to SPCoder's logger window.
+
+
