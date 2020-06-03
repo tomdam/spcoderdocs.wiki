@@ -1,5 +1,12 @@
 Autorun scripts is a feature of SPCoder that allows you to automatically execute some C# code on SPCoder startup.
 
+## Autorun scripts window
+By default the window is located at the bottom of the main screen. There you can see all the registered autorun scripts, view their code, change their order, delete them and save the autorun configuration. 
+
+![Autorun 1](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/autorun1.PNG)
+
+## Default autorun scripts 
+
 There are 4 default autorun scripts and users can also add their own. The default autorun scripts are:
 
 * Base Imports Script 
@@ -30,11 +37,6 @@ This file contains the code for registering the SPCoder plugins. By default this
 
 ### Base AutoConnect Script
 Here you can put the code for connecting to data sources so the next time you start SPCoder it will connect to wanted data source at startup. It can be usefull if you work with one data source often so that you have available data immediately after SPCoder startup. By default this file contains multiple examples on how to connect to File system, Github repo, SharePoint.
-
-## Autorun scripts window
-By default the window is located at the bottom of the main screen. There you can see all the registered autorun scripts, view their code, change their order, delete them and save the autorun configuration. 
-
-![Autorun 1](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/autorun1.PNG)
 
 If you want to save some file as autorun script, you can simply do it with "Save as autorun" menu button:
 
