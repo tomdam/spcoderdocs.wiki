@@ -5,10 +5,12 @@
     * [Autorun scripts](Autorun-scripts)
     * [Code editor](Code-editor)
     * [Describer](Describer)
+    * [Grid viewer](Grid-viewer)
     * [Explorer](Explorer)
     * [Log window](Log-window)
     * [Output window](Output-window)
     * [Properties viewer](Properties-viewer)
+    * [Context window](Context-window)
     * [Crypto helper](Crypto-helper)
 * Examples
 	* [Welcome example](Welcome-example)
