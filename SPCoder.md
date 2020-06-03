@@ -1,4 +1,4 @@
-**SPCoder** is the desktop application for _writing_ and _executing_ **C#** code in real time, without the need for other tools (like Visual Studio). It uses [Roslyn](https://github.com/dotnet/roslyn) for analysis and execution of the C# code.
+**SPCoder** is the desktop application for _writing_ and _executing_ **C#** code in real time, without the need for other tools like Visual Studio. It uses [Roslyn](https://github.com/dotnet/roslyn) for analysis and execution of the C# code.
 
 The built-in code editor is available, with syntax highlighting and autocomplete features.
 SPCoder also contains various useful features like Grid viewer, Properties window, Describer window, which can be used for inspecting the variables.
