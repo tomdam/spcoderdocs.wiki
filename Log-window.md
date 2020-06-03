@@ -1,4 +1,4 @@
-Log window is a feature of SPCoder that collects and shows all log messages from application. It is used by SPCoder to log important events such as errors, but also can be used by custom scripts using SPCoder log API.
+Log window is a feature of SPCoder that collects and shows all log messages from application. It is used by SPCoder to log important events such as errors, but also can be used by custom scripts using SPCoder logger object.
 By default the window is located at the right side of the main screen.
 
 ## Example usage
