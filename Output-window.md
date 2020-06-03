@@ -40,5 +40,10 @@ println( main.ActiveDocument.Fctb.Text );
 ```
 ![Output 2](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/output2.PNG)
 
-Output window contains one setting. It is a checkbox **Clear output before new execution**. That checkbox controls the behaviour of SPCoder's output mechanism. If it is selected, the output will be cleared at the beginning of every execution.
+## Settings
+
+Output window contains one setting. It is a checkbox **Clear output before new execution**. That checkbox controls the behaviour of SPCoder's output mechanism. 
+
+If it is selected, the output will be cleared at the beginning of every execution.
+
 If you want to retain previous state of the Output window between code executions, you can uncheck that checkbox.
