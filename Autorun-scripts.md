@@ -25,3 +25,7 @@ This file also contains the definition of `execFile(string path)` function, that
 ### Base Plugins
 This file contains the code for registering the SPCoder plugins. By default this code takes all the .csx files from `Scripts\CSharp\Plugins\` folder and executes them. It also contains some utility methods used by some of the plugins. If you want to register your own plugin, you can save the code for plugin in the .csx file in mentioned folder and it will be automatically registered next time you start SPCoder.
 
+### Base AutoConnect Script
+Here you can put the code for connecting to data sources so the next time you start SPCoder it will connect to wanted data source at startup. It can be usefull if you work with one data source often so that you have available data immediately after SPCoder startup. By default this file contains multiple examples on how to connect to File system, Github repo, SharePoint.
+
+
