@@ -21,7 +21,7 @@ dt.Rows.Add(new string[] {"val 1", "val 2"});
 dt.Rows.Add(new string[] {"val 3", "val 4"});
 ```
 
-![Grid viewer 2](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/gridviewer2.PNG)
+![Grid viewer 5](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/gridviewer5.PNG)
 
 ### Usage with plugins
 Grid viewer can also opened directly from code with the following code:
