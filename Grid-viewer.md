@@ -7,7 +7,7 @@ Grid viewer uses [DataGridView](https://docs.microsoft.com/en-us/dotnet/api/syst
 
 This example shows the use of expressions where you list the content of `main.Modules` variable in grid viewer:
 
-![Grid viewer 1](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/gridviewer1.PNG)
+![Grid viewer 4](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/gridviewer4.PNG)
 
 This example shows the simple way to create DataTable object using code and the result when that object is shown in Grid viewer.
 
