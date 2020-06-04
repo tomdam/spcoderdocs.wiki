@@ -46,7 +46,7 @@ Every node in tree view can show some actions when user right clicks it. The lis
          * Open in browser - opens the SP site collection in browser
          * Copy link - copies the link to SP site collection to clipboard
          * Refresh - gets the latest site structure from the server and recreates the tree view
-         * Close - removes the site from tree view and removes any automatically added object from Context window
+         * Close - removes the site from tree view and removes any automatically added objects from Context window
     * Web
          * Open in browser - opens the SP site in browser
          * Copy link - copies the link to SP site to clipboard
