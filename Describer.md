@@ -3,13 +3,13 @@ Describer is a feature of SPCoder that allows you to explore the properties of a
 ## Describer window
 Describer shows all the properties of the object in text format, so they can easily be checked or selected and copied if needed.
 
-![Describer 1](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/describer1.PNG)
+![Describer 1](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/describer11.PNG)
 
 The text input field also accepts the expressions, so you can either write just variable name (`main` in first example) or an expression (`main.AccessibilityObject` in other example).
 
 If you need to check the inner property of an object, you can just double-click its name and it will automatically be appended to the previous expression. So you just need to click _Describe_ button to view its properties (_Bounds_ in second example).
 
-![Describer 2](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/describer2.PNG)
+![Describer 2](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/describer12.PNG)
 
 ### Describer settings
 Describer window contains several settings.
@@ -22,7 +22,7 @@ Describer window contains several settings.
 * **Breadcrumbs** - with this you can track the path of your object graph, and easily check properties of some previous object.
 * **Indexer** - If your variable contains items that can be accessed using an indexer, like an array, you can use the Up/Down indexer control to display its items.
 
-![Describer 3](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/describer3.PNG)
+![Describer 3](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/describer13.PNG)
 
 Example MSDN page:
 
