@@ -2,7 +2,7 @@ The Explorer window is similar to solution explorer in Visual studio. It can be 
 
 By default the explorer window is located on the left side of the main window. You can connect to the data source by entering the _address_ to the text input field, choosing the _connector_ and clicking the _Connect_ button.
 
-![Explorer 1](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/explorer1.PNG)
+![Explorer 1](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/explorer11.PNG)
 
 ## Connectors
 SPCoder contains different connectors (modules), so you can easily connect to the following data sources or "endpoints":
