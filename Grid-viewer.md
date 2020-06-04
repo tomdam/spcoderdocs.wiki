@@ -7,7 +7,7 @@ Grid viewer uses [DataGridView](https://docs.microsoft.com/en-us/dotnet/api/syst
 
 This example shows the use of expressions where you list the content of `main.Modules` variable in grid viewer:
 
-![Grid viewer 4](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/gridviewer4.PNG)
+![Grid viewer 4](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/gridviewer14.PNG)
 
 This example shows the simple way to create DataTable object using code and the result when that object is shown in Grid viewer.
 
@@ -34,6 +34,6 @@ Method ShowExpressionInGrid expects the valid c# expression or name of the varia
 
 This mechanism is used by some of the plugins to display data. **Show items in grid** plugin for SharePoint lists and libraries uses this mechanism to display Items after it downloads them from server. 
 
-![Grid viewer 3](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/gridviewer3.PNG)
+![Grid viewer 3](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/gridviewer13.PNG)
 
 The same thing is used by **Show data in grid** plugin for Excel files with File system connector.
