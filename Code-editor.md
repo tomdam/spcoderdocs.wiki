@@ -60,6 +60,10 @@ SPCoder supports standard code editing features, like _Copy_, _Paste_, _Cut_, _S
 Example that shows code editing controls:
 ![Code editor 7](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/codeeditor7.PNG)
 
+Example that shows Find/Replace control:
+![Code editor 8](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/codeeditor8.PNG)
+
+
 You can also use _Paragraph_ feature to show white characters in your code, and use _Word wrap_ feature to wrap the text (Notice that Paragraph and Word wrap buttons on toolstrip menu are checked in next example).
 
 ![Code editor 5](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/codeeditor5.PNG)
