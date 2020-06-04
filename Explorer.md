@@ -1,6 +1,6 @@
 The Explorer window is similar to solution explorer in Visual studio. It can be used for connecting to data sources supported by SPCoder.
 
-By default the window is located on the left side of the main window. You can connect to the data source by entering the _address_ to the text input field, choosing the _connector_ and clicking the _Connect_ button.
+By default the explorer window is located on the left side of the main window. You can connect to the data source by entering the _address_ to the text input field, choosing the _connector_ and clicking the _Connect_ button.
 
 ![Explorer 1](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/explorer1.PNG)
 
@@ -16,7 +16,7 @@ SPCoder contains different connectors (modules), so you can easily connect to th
 
 ![Explorer 3](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/explorer3.PNG)
 
-After you connect to the data source, the content will be added to tree view in Explorer window. The content of the treeview depends on the type of connector:
+After you connect to the data source, the content will be added to tree view. The content of the tree view depends on the type of connector:
 * File system - files and subfolders 
 * Github repo - files and subfolders 
 * SharePoint connectors - Site, subwebs, lists and libraries
@@ -27,3 +27,37 @@ Every node in tree view can show some actions when user right clicks it. The lis
 
 ![Explorer 4](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/explorer4.PNG)
 
+* File system
+    * files 
+         * Open - displays the content of the file in SPCoder code editor
+         * Open in application - opens the file in system application
+         * Show data in grid - gets the content of the first sheet of excel file and shows it in GridViewer - **This item was added using a plugin** - _only available for .xlsx files_
+    * subfolders
+         * Open in explorer - opens the folder in System file explorer
+* Github repo
+    * files 
+         * Open - downloads the file and displays its content in SPCoder code editor
+         * Copy link - copies the link to file to clipboard
+    * subfolders
+         * Open in browser - opens the github page for the folder in browser
+         * Copy link - copies the link to file to clipboard
+* SharePoint connectors - Site, subwebs, lists and libraries
+    * site
+         * Open in browser - opens the SP site collection in browser
+         * Copy link - copies the link to SP site collection to clipboard
+         * Refresh - gets the latest site structure from the server and recreates the tree view
+         * Close - removes the site from tree view and removes any automatically added object from Context window
+    * web
+         * Open in browser - opens the SP site in browser
+         * Copy link - copies the link to SP site to clipboard
+         * Refresh - gets the latest site structure from the server and recreates the tree view under it
+         * Get PnP provisioning template xml - generates the PnP provisioning template xml and displays it in code editor - **This item was added using a plugin**
+    * list or library
+         * Open in browser - opens the SP site collection in browser
+         * Copy link - copies the link to SP site collection to clipboard
+         * Show items in grid - gets all the elements from selected list and shows them in GridViewer **This item was added using a plugin**
+* Web page - parsed html tags of a web page
+    * View source - displays the source of the element in SPCoder code editor
+
+
+### Plugins
