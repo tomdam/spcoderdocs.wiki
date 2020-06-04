@@ -24,6 +24,6 @@ Describer window contains several settings.
 
 ![Describer 3](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/describer111.PNG)
 
-Example MSDN page:
+Example [MSDN](https://docs.microsoft.com/en-us/dotnet/api/system.drawing.rectangle) page:
 
 ![Describer 4](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/describer4.PNG)
