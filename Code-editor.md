@@ -1,6 +1,6 @@
 SPCoder’s code editor uses the [Fast Colored TextBox](https://github.com/PavelTorgashov/FastColoredTextBox) control.
 
-Code editor windows are by default opened in central dock position. You can create new code editor window by clicking the `New` button on toolstrip menu or `File->New` main menu.
+Code editor windows are by default opened in central dock position. You can create new code editor window by clicking the `New` button on toolstrip menu or `File->New` button in main menu.
 
 ![Code editor 1](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/codeeditor1.PNG)
 
@@ -43,3 +43,17 @@ var dt = new DataTable();
 //to choose Columns from the list
 dt.Columns.Add("col1");
 ```
+By default SPCoder won't offer the extension methods of a type when showing autocomplete members. If you want to see the extension methods too, you can activate that feature by checking the `Code -> Autocomplete - show extension methods` checkbox in the main menu.
+
+![Code editor 4](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/codeeditor14.PNG)
+
+### Standard file handling controls
+SPCoder supports standard file handling features, like _New_, _Open_, _Save_, _Save as_, _Print_. It also saves the list of the opened files in settings config file, so the next time you start SPCoder it will try to open the same files that were opened last time before the app was closed.
+SPCoder also keeps track of the files you had closed and you can reopen some of them from Recent list (`File -> Recent` in main menu).
+
+![Code editor 6](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/codeeditor6.PNG)
+
+
+
+
+Cut, C
