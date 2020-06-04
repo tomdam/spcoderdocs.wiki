@@ -3,7 +3,7 @@ Autorun scripts is a feature of SPCoder that allows you to automatically execute
 ## Autorun scripts window
 By default the window is located at the bottom of the main screen. There you can see all the registered autorun scripts, view their code, change their order, delete them and save the autorun configuration. 
 
-![Autorun 1](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/autorun1.PNG)
+![Autorun 1](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/autorun11.PNG)
 
 ## Default autorun scripts 
 
@@ -40,4 +40,4 @@ Here you can put the code for connecting to data sources so the next time you st
 
 If you want to save some file as autorun script, you can simply do it with "Save as autorun" menu button:
 
-![Autorun 2](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/autorun2.PNG)
+![Autorun 2](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/autorun12.PNG)
