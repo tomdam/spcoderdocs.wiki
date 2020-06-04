@@ -3,7 +3,7 @@ Context window is a feature of SPCoder which serves as a link between objects in
 ## Context window
 By default the window is located at the bottom of the main screen.
 
-![Context 1](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/context1.png)
+![Context 1](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/context11.png)
 
 ### Usage
 Every SPCoder connector adds one or more objects to the context after successful connection to the data source is established. For example, after you connect to SharePoint online site, 3 objects will be added to SPCoder Context:
@@ -15,7 +15,7 @@ You can add new objects to context by dragging them from the Explorer window's t
 
 After adding the object to Context, you can use it in code:
 
-![Context 2](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/context2.png)
+![Context 2](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/context12.png)
 
 Important note: `You can regularly declare variables and use them in your code without the need to add them to Context window.`
 
@@ -35,5 +35,5 @@ There are 4 options available for every context item:
 * **Delete** - Deletes the selected object from context
 * **Rename** - Renames the selected object's variable name.
 
-![Context 3](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/context3.png)
+![Context 3](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/context13.png)
 
