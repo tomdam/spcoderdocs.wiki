@@ -32,13 +32,13 @@ main.OutputWindow.RtOutput.Text += "\nRoslyn rullezz!\n";
 
 println(main.Text);
 ```
-![Output 1](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/output11.PNG)
+![Output 1](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/output111.PNG)
 
 Next interesting example shows how we can access the text in current code editor and write it to output window:
 ```csharp 
 println( main.ActiveDocument.Fctb.Text );
 ```
-![Output 2](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/output12.PNG)
+![Output 2](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/output112.PNG)
 
 ## Settings
 
