@@ -28,36 +28,36 @@ Every node in tree view can show some actions when user right clicks it. The lis
 ![Explorer 4](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/explorer4.PNG)
 
 * File system
-    * files 
+    * Files 
          * Open - displays the content of the file in SPCoder code editor
          * Open in application - opens the file in system application
          * Show data in grid - gets the content of the first sheet of excel file and shows it in GridViewer - **This item was added using a plugin** - _only available for .xlsx files_
-    * subfolders
+    * Subfolders
          * Open in explorer - opens the folder in System file explorer
 * Github repo
-    * files 
+    * Files 
          * Open - downloads the file and displays its content in SPCoder code editor
          * Copy link - copies the link to file to clipboard
-    * subfolders
+    * Subfolders
          * Open in browser - opens the github page for the folder in browser
          * Copy link - copies the link to file to clipboard
-* SharePoint connectors - Site, subwebs, lists and libraries
-    * site
+* SharePoint connectors
+    * Site
          * Open in browser - opens the SP site collection in browser
          * Copy link - copies the link to SP site collection to clipboard
          * Refresh - gets the latest site structure from the server and recreates the tree view
          * Close - removes the site from tree view and removes any automatically added object from Context window
-    * web
+    * Web
          * Open in browser - opens the SP site in browser
          * Copy link - copies the link to SP site to clipboard
          * Refresh - gets the latest site structure from the server and recreates the tree view under it
          * Get PnP provisioning template xml - generates the PnP provisioning template xml and displays it in code editor - **This item was added using a plugin**
-    * list or library
+    * List or library
          * Open in browser - opens the SP site collection in browser
          * Copy link - copies the link to SP site collection to clipboard
          * Show items in grid - gets all the elements from selected list and shows them in GridViewer **This item was added using a plugin**
-* Web page - parsed html tags of a web page
+* Web page
     * View source - displays the source of the element in SPCoder code editor
 
-
 ### Plugins
+It is possible to add your own tree view actions to specific types of nodes by using the [Plugins](Plugins) mechanism. 
