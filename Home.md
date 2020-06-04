@@ -19,7 +19,7 @@ That means you can write something like this:
 select it and press F5 or Execute button and it will write the string "`Hello world`" to the output window, without the need for creating the class and the Main() method.
 It also supports all the other features of C# language, so you can create classes, instantiate objects, call methods, invoke delegates, etc.
 
-![](https://github.com/tomdam/spcoderdocs/blob/master/imgs/main.PNG)
+![](https://github.com/tomdam/spcoderdocs/blob/master/imgs/main0.PNG)
 
 
 The main motivation for creating the tool like SPCoder was the need for a tool that could directly call SharePoint's object model (thus the name **SPCoder**) in a language different than PowerShell. The first version of SPCoder used IronPython instead of C#.
