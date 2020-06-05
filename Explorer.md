@@ -2,7 +2,9 @@ The Explorer window is similar to solution explorer in Visual studio. It can be 
 
 By default the explorer window is located on the left side of the main window. You can connect to the data source by entering the _address_ to the text input field, choosing the _connector_ and clicking the _Connect_ button.
 
-![Explorer 1](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/explorer111.PNG)
+In case the connection requires authentication, Login window will show up, where you can enter the authentication details:
+
+![Explorer 5](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/explorer5.PNG)
 
 ## Connectors
 SPCoder contains different connectors (modules), so you can easily connect to the following data sources or "endpoints":
@@ -58,6 +60,8 @@ Every node in tree view can show some actions when user right clicks it. The lis
          * Show items in grid - gets all the elements from selected list and shows them in GridViewer **This item was added using a plugin**
 * Web page
     * View source - displays the source of the element in SPCoder code editor
+
+![Explorer 1](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/explorer111.PNG)
 
 ### Plugins
 It is possible to add your own tree view actions to specific types of nodes by using the [Plugins](Plugins) mechanism. 
