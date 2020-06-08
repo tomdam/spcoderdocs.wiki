@@ -1,7 +1,7 @@
 * [SPCoder](Home)
 * [Intallation](Intallation)
-* [Main window](Main-window)
 * [Plugins](Plugins)
+* [Main window](Main-window)
 * Windows
     * [Autorun scripts](Autorun-scripts)
     * [Code editor](Code-editor)
