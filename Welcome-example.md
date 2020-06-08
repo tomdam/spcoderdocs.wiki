@@ -48,6 +48,11 @@ main.ShowProperties( folders, "folders");
 main.SpGrid.ShowExpressionInGrid("folders");
 main.ShowGridWindow();
 
+//We can also open new code windows directly from code
+//This can be useful if we want to create our own plugins
+string sourceCode = "var a = 1;\nprintln(a);";
+main.GenerateNewSourceTab("newCode.csx", sourceCode, "newCode.csx", "csx");
+
 //You can check out the "Corona" example, for more complex code samples that involve 
 //the use of multiple SPCoder connectors and external libraries
 
