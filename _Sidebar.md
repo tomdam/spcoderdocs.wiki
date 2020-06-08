@@ -1,4 +1,5 @@
 * [SPCoder](Home)
+* [Intallation](Intallation)
 * [Main window](Main-window)
 * [Plugins](Plugins)
 * Windows
