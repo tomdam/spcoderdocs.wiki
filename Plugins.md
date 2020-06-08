@@ -19,8 +19,17 @@ SPCoder contains following plugins:
 ### Implementation
 The code for registering plugins is located in `Scripts\CSharp\SPPluginsScripts.csx` autorun script file. 
 
-To implement a new plugin, you need to create a class, inherit the `SPCoder.Core.Plugins.BasePlugin` class and override `public abstract void Execute(Object target);` method. When run, this method will be called by SPCoder app and it will receive an object from treeview as a parameter. The rest of the implementation is up to your requirements. 
+To implement a new plugin, you need to create a class, inherit the `SPCoder.Core.Plugins.BasePlugin` class and override `public abstract void Execute(Object target);` method. When run, this method will be called by SPCoder app and it will receive an object from treeview as a parameter. 
 
-You can check the existing plugins to see how to show data in GridViewer or how to create new code editor and put text in it.
+You can also register a callback which will be called by SPCoder after the Execute method returns the result. The callback can be registered during the registration of the plugin. In this example you can see how to register a callback that would create new code window with some source code:
+```csharp
+SPSharePointWebPnpTemplateGetter webPnPTemplateGetter = new SPSharePointWebPnpTemplateGetter();
+webPnPTemplateGetter.Callback += GenerateNewSourceTab;
+PluginContainer.Register(webPnPTemplateGetter);
+```
+
+The rest of the implementation is up to your requirements. 
+
+You can check the existing plugins to see how to show data in GridViewer or how to create new code editor and put text  (source code) in it.
 
 
