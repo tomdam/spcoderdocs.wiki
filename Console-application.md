@@ -54,3 +54,5 @@ The default code.csx file contains just a Console.WriteLine call, so you can rep
 //here you can write your code 
 Console.WriteLine("code");
 ```
+### Installation
+Depending on your requirements, **SPCoder.RunnerApp** can be run in timed intervals by creating the Windows Task Scheduler to run the application, it can be run manually by just starting the **SPCoder.RunnerApp.exe** or in any other available way. You could also create **Azure WebJob** and upload the SPCoder.RunnerApp.exe package to Azure so that it runs your code in the Azure cloud.
