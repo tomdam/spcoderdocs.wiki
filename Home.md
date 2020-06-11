@@ -36,7 +36,7 @@ Other connectors can be created and added to SPCoder. For instance one could eas
 
 SPCoder has been successfully used in different scenarios, to list some:
 * Migration of large corporate Mediawiki site to SharePoint online
-* Migration of File shares to SharePoint online
+* Migration of various File shares to SharePoint online
 * Migration of content from Alfresco to SharePoint 2016
 * Migration of content from SharePoint 2010/2013 to SharePoint 2016
 * Executing various post migration updates and checks
@@ -44,4 +44,4 @@ SPCoder has been successfully used in different scenarios, to list some:
 * Implementing service for transfering data from IBM Informix db to external REST API
 * ...
 
-Best way to learn more about SPCoder is through our examples. Once you start SPCoder, the Welcome example will be displayed, and for more complex stuff you should check the Corona example.
+Best way to learn more about SPCoder is through our examples. Once you start SPCoder, the [Welcome example](Welcome-example) will be displayed, and for more complex stuff you should check the [Corona example](Corona-example).
