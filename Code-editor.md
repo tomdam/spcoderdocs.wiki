@@ -24,7 +24,11 @@ You can execute the code in the active code editor by pressing F5 on keybord or 
 **Important tips:** 
 * You can execute only part of the code by selecting it. If nothing is selected then all the code from the active code editor will be executed.
 * If an error occurs during the execution of the code, log entry with error details will be made. If the error is related to some specific part of the code (like compilation error), that line will be marked with red color in code editor.
-* Code is executed in separate thread (asynchronously)! That means that you can continue working in SPCoder while code is executing. You can also start executing another part of the code while the first execution is running, but you need to be careful if next execution depends on a value from previous one. It is best to avoid paralel executions if they are not absolutely needed.
+* Code is executed either on a separate thread (asynchronously) or on the application thread. 
+	* By default the asynchronous execution is enabled, and the setting for changing that behaviour is located in main menu, `Code -> Asynchronous code execution`. That means that you can continue working in SPCoder while your code is executing. You can also start executing another part of the code while the first execution is running, but you need to be careful if next execution depends on a value from previous one. It is best to avoid paralel executions if they are not absolutely needed. 
+	* If you run code synchronously, then, in cases of long running operations, the application would freeze and you wouldn't be able to do anything with it, until the execution finishes.
+
+![Code editor 22](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/codeeditor22.PNG)
 
 ### Autocomplete
 One of the features of code editor is autocomplete. It helps you while typing by suggesting properties and methods of the variable.
@@ -45,7 +49,7 @@ dt.Columns.Add("col1");
 ```
 By default SPCoder won't offer the extension methods of a type when showing autocomplete members. If you want to see the extension methods too, you can activate that feature by checking the `Code -> Autocomplete - show extension methods` checkbox in the main menu.
 
-![Code editor 4](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/codeeditor14.PNG)
+![Code editor 21](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/codeeditor21.PNG)
 
 ### File handling controls
 SPCoder supports standard file handling features, like _New_, _Open_, _Save_, _Save as_, _Print_. It also saves the list of the opened files in settings config file, so the next time you start SPCoder it will try to open the same files that were opened last time before the app was closed.
