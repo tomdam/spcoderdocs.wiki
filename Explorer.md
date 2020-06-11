@@ -6,6 +6,8 @@ In case the connection requires authentication, Login window will show up, where
 
 ![Explorer 5](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/explorer5.PNG)
 
+SPCoder **will never** save your authentication details to disk. The authentication details will only be used by Microsoft's library to make the connection with the server.
+
 ## Connectors
 SPCoder contains different connectors (modules), so you can easily connect to the following data sources or "endpoints":
 * SharePoint on-premise (Server side object model)
