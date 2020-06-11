@@ -16,13 +16,13 @@ Some of the standard cases for using SPCoder are:
 SPCoder supports execution of C# expressions. 
 That means you can write something like this: 
 `	Console.WriteLine("Hello world")`
-select it and press F5 or Execute button and it will write the string "`Hello world`" to the output window, without the need for creating the class and the Main() method.
+select it and press F5 on Keyboard or click the Execute button and it will write the string `Hello world` to the output window, without the need for creating a class and the Main() method.
 It also supports all the other features of C# language, so you can create classes, instantiate objects, call methods, invoke delegates, etc.
 
 ![](https://github.com/tomdam/spcoderdocs/blob/master/imgs/main0.PNG)
 
 
-The initial motivation for creating the application like SPCoder was the need for a tool that could directly call SharePoint's object model (thus the name **SPCoder**) in a language different than PowerShell. The first version of SPCoder used IronPython instead of C#. 
+The initial motivation for creating the application like SPCoder was the need for a tool that could directly call SharePoint's object model (hence the name **SP**Coder) in a language different than PowerShell. The first version of SPCoder used IronPython instead of C#. 
 
 SPCoder contains different connectors (modules), so you can easily connect to the following data sources (endpoints) :
 * Filesystem - get the content of a folder or a drive
@@ -34,7 +34,7 @@ SPCoder contains different connectors (modules), so you can easily connect to th
 
 Other connectors can be created and added to SPCoder. For instance one could easily create the Facebook connector using Facebook .net sdk, which could be used to connect to a Facebook account, get the list of friends, posts, images, etc.
 
-SPCoder has been successfully used in following scenarios, to list some:
+SPCoder has been successfully used in different scenarios, to list some:
 * Migration of large corporate Mediawiki site to SharePoint online
 * Migration of File shares to SharePoint online
 * Migration of content from Alfresco to SharePoint 2016
