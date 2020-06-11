@@ -1,6 +1,6 @@
 * [SPCoder](Home)
 * [Installation](Installation)
-* [RunnerApp](Console-Application)
+* [RunnerApp](RunnerApp)
 * [Plugins](Plugins)
 * [Main window](Main-window)
 * Windows
