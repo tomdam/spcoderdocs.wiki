@@ -14,6 +14,18 @@ main.Connect(@"\\myothermachine\Share", "File system");
 ### Usage
 After the connection is made, SPCoder will add the root folder to the Context window and name the variable `directoryinfo` (In case the variable with the same name already exists, it will append the number to the name, similar to `directoryinfo1` or `directoryinfo2`)
 
+![File system 2](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/filesystemconnector3.png)
+
+You can then write your code to call the members of `System.IO.DirectoryInfo` object. For instance, the following code  writes the names of all subfolders to Output window:
+
+```csharp
+var folders = directoryinfo.GetDirectories();
+foreach(var f in folders)
+{
+    println( f.FullName);
+}
+```
+
 ### Actions
 
 * Files 
