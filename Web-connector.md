@@ -7,7 +7,7 @@ The other way to connect to a web page is by calling the `main.Connect` method:
 ```csharp
 main.Connect("https://www.google.com", "Web page");
 
-main.Connect("https://localhost", "Web page");
+main.Connect("http://localhost", "Web page");
 ```
 
 ![Web connector](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/webpageconnector1.PNG)
