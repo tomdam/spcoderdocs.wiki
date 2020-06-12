@@ -10,7 +10,7 @@ main.Connect("https://github.com/tomdam/spcoder", "Github repo");
 main.Connect("https://github.com/dotnet/roslyn", "Github repo");
 ```
 
-![Github connector](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/githubconnector1.png)
+![Github connector](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/githubconnector11.png)
 
 ### Actions
 SPCoder Explorerview shows the context menu when an item is clicked with right mouse button. When you right-click on an item added by Github connector, the following menu actions are available:
@@ -22,6 +22,6 @@ SPCoder Explorerview shows the context menu when an item is clicked with right m
 	 * Open in browser - opens the github page for the folder in browser
 	 * Copy link - copies the link to file to clipboard
 
-![Github 2](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/githubconnector2.png)
+![Github 21](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/githubconnector21.png)
 
 ![Github 3](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/githubconnector3.png)
