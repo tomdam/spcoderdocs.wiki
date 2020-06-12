@@ -29,7 +29,7 @@ After you connect to the data source, the content will be added to tree view. Th
 ### Treeview menu actions
 Every node in tree view can show some actions when user right clicks it. The list of actions depend on the node type.
 
-![Explorer 4](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/explorer4.PNG)
+![Explorer 41](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/explorer41.PNG)
 
 * File system
     * Files 
