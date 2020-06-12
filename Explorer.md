@@ -63,7 +63,7 @@ Every node in tree view can show some actions when user right clicks it. The lis
 * Web page
     * View source - displays the source of the element in SPCoder code editor
 
-![Explorer 1](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/explorer111.PNG)
+![Explorer 1](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/explorer12.PNG)
 
 ### Plugins
 It is possible to add your own tree view actions to specific types of nodes by using the [Plugins](Plugins) mechanism. 
