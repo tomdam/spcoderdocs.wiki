@@ -5,8 +5,9 @@ You can connect to a Github repository by entering the repo url to Explorerview 
 The other way to connect to a Github repository is by calling the `main.Connect` method:
 
 ```csharp
-main.Connect(@"C:\", "Github");
+main.Connect("https://github.com/tomdam/spcoder", "Github repo");
 
+main.Connect("https://github.com/dotnet/roslyn", "Github repo");
 ```
 
 ![File system connector](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/filesystemconnector2.png)
@@ -26,14 +27,14 @@ foreach(var f in folders)
 }
 ```
 ### Actions
-SPCoder Explorerview shows the context menu when an item is clicked with right mouse button. When you right-click on an item added by File connector, the following menu actions are available:
+SPCoder Explorerview shows the context menu when an item is clicked with right mouse button. When you right-click on an item added by Github connector, the following menu actions are available:
 
 * Files 
-	 * Open - displays the content of the file in SPCoder code editor
-	 * Open in application - opens the file in system application
-	 * Show data in grid - gets the content of the first sheet of excel file and shows it in GridViewer - **This item was added using a plugin** - _only available for .xlsx files_
+	 * Open - downloads the file and displays its content in SPCoder code editor
+	 * Copy link - copies the link to file to clipboard
 * Subfolders
-	 * Open in explorer - opens the folder in System file explorer
+	 * Open in browser - opens the github page for the folder in browser
+	 * Copy link - copies the link to file to clipboard
 
 ![File system 4](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/filesystemconnector4.png)
 
