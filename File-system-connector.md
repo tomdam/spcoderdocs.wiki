@@ -5,11 +5,14 @@ You can connect to a folder/drive by entering the path to Explorerview address f
 The other way to connect to a folder/drive is by calling the `main.Connect` method:
 
 ```csharp
-main.Connect("C:\\", "File system");
-main.Connect("\\myothermachine\\Share", "File system");
+main.Connect(@"C:\", "File system");
+main.Connect(@"\\myothermachine\Share", "File system");
 ```
-After the connection is made, SPCoder will add the root folder to the Context window and name the variable `directoryinfo` (In case the variable with the same name already exists, it will append the number to the name, similar to `directoryinfo1` or `directoryinfo2`)
 
+![File system connector](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/filesystemconnector2.png)
+
+### Usage
+After the connection is made, SPCoder will add the root folder to the Context window and name the variable `directoryinfo` (In case the variable with the same name already exists, it will append the number to the name, similar to `directoryinfo1` or `directoryinfo2`)
 
 ### Actions
 
