@@ -1,0 +1,21 @@
+File system connector is a SPCoder module that can be used to connect to a specific folder/drive and to show the file structure in SPCoder's Explorerview. It can connect to a local or UNC path.
+
+### Connecting
+You can connect to a folder/drive by entering the path to Explorerview address field, choosing the File system connector and clicking the Connect button.
+The other way to connect to a folder/drive is by calling the `main.Connect` method:
+
+```csharp
+main.Connect("C:\\", "File system");
+main.Connect("\\myothermachine\\Share", "File system");
+```
+After the connection is made, SPCoder will add the root folder to the Context window and name the variable `directoryinfo` (In case the variable with the same name already exists, it will append the number to the name, similar to `directoryinfo1` or `directoryinfo2`)
+
+
+### Actions
+
+* Files 
+	 * Open - displays the content of the file in SPCoder code editor
+	 * Open in application - opens the file in system application
+	 * Show data in grid - gets the content of the first sheet of excel file and shows it in GridViewer - **This item was added using a plugin** - _only available for .xlsx files_
+* Subfolders
+	 * Open in explorer - opens the folder in System file explorer
