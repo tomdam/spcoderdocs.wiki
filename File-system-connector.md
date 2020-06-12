@@ -25,8 +25,8 @@ foreach(var f in folders)
     println( f.FullName);
 }
 ```
-
 ### Actions
+SPCoder Explorerview shows the context menu when an item is clicked with right mouse button. When you right-click on an item added by File connector, the following menu actions are available:
 
 * Files 
 	 * Open - displays the content of the file in SPCoder code editor
@@ -34,3 +34,7 @@ foreach(var f in folders)
 	 * Show data in grid - gets the content of the first sheet of excel file and shows it in GridViewer - **This item was added using a plugin** - _only available for .xlsx files_
 * Subfolders
 	 * Open in explorer - opens the folder in System file explorer
+
+![File system 4](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/filesystemconnector4.png)
+
+![File system 5](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/filesystemconnector5.png)
