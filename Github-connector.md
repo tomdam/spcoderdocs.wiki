@@ -1,4 +1,4 @@
-Github connector is a SPCoder module that can be used to connect to a specific Github repository and to show the file structure in SPCoder's Explorerview. 
+Github connector is a SPCoder module that can be used to connect to a specific Github repository and to show the file structure in SPCoder's Explorerview. You can only **read** content from github with this connector.
 
 ### Connecting
 You can connect to a Github repository by entering the repo url to Explorerview address field, choosing the Github connector and clicking the Connect button.
