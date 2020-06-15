@@ -73,3 +73,6 @@ SPCoder Explorerview shows the context menu when an item is clicked with right m
 	 * Show items in grid - gets all the elements from selected list and shows them in GridViewer **This item was added using a plugin**
 
 ![CSOM Connector 4](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/sharepointcsomconnector4.PNG)
+
+### Supported versions
+You can use SharePoint CSOM connector to connect to SharePoint on-premise 2010, 2013, 2016, 2019 and SharePoint Online. SPCoder uses the latest nuget version of CSOM library provided by Microsoft. 
