@@ -27,32 +27,49 @@ main.Connect("SP-On-Premise-site-url", "SharePoint Client FBA", "FBAusername", "
 
 ```
 
-![CSOM connector](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/sharepointcsomconnector2.PNG)
+![CSOM Connector](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/sharepointcsomconnector3.PNG)
 
 ### Usage
 After the connection is made, SPCoder will add the Site collection object, Web object and ClientContext object to the Context window and name the variables `site`, `web` and `context`  (In case a variable with the same name already exists, it will append the number to the name, similar to `site1` or `site2`)
 
-![File system 2](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/filesystemconnector3.png)
+![CSOM connector](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/sharepointcsomconnector2.PNG)
 
-You can then write your code to call the members of `System.IO.DirectoryInfo` object. For instance, the following code  writes the names of all subfolders to Output window:
+You can also add any list/library/subsite to the context simply by dragging and dropping them from Explorerview to Context window.
+
+You can then write your code to manipulate data in SharePoint:
 
 ```csharp
-var folders = directoryinfo.GetDirectories();
-foreach(var f in folders)
-{
-    println( f.FullName);
-}
+context.Load(web, w => w.Url); 
+context.ExecuteQuery();
+
+var coronaList = web.GetList(web.Url + "/Lists/Corona");  
+context.Load(coronaList);
+context.ExecuteQuery();
+
+CamlQuery query = CamlQuery.CreateAllItemsQuery();
+var coronaItems = coronaList.GetItems(query);
+coronaList.Context.Load(coronaItems, its => its.Include(item => item["ID"], 
+    item => item["TotalCases"], 
+    item => item["Title"]) );
+context.ExecuteQuery();
+
 ```
 ### Actions
-SPCoder Explorerview shows the context menu when an item is clicked with right mouse button. When you right-click on an item added by File connector, the following menu actions are available:
+SPCoder Explorerview shows the context menu when an item is clicked with right mouse button. When you right-click on an item added by SharePoint CSOM connector, the following menu actions are available:
 
-* Files 
-	 * Open - displays the content of the file in SPCoder code editor
-	 * Open in application - opens the file in system application
-	 * Show data in grid - gets the content of the first sheet of excel file and shows it in GridViewer - **This item was added using a plugin** - _only available for .xlsx files_
-* Subfolders
-	 * Open in explorer - opens the folder in System file explorer
+* Site
+	 * Open in browser - opens the SP site collection in browser
+	 * Copy link - copies the link to SP site collection to clipboard
+	 * Refresh - gets the latest site structure from the server and recreates the tree view
+	 * Close - removes the site from tree view and removes any automatically added objects from Context window
+* Web
+	 * Open in browser - opens the SP site in browser
+	 * Copy link - copies the link to SP site to clipboard
+	 * Refresh - gets the latest site structure from the server and recreates the tree view under it
+	 * Get PnP provisioning template xml - generates the PnP provisioning template xml and displays it in code editor - **This item was added using a plugin**
+* List or library
+	 * Open in browser - opens the SP site collection in browser
+	 * Copy link - copies the link to SP site collection to clipboard
+	 * Show items in grid - gets all the elements from selected list and shows them in GridViewer **This item was added using a plugin**
 
-![File system 4](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/filesystemconnector4.png)
-
-![File system 5](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/filesystemconnector5.png)
+![CSOM Connector 4](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/sharepointcsomconnector4.PNG)
