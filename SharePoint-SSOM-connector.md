@@ -1,14 +1,12 @@
 SharePoint SSOM connector is a SPCoder module that can be used to connect to SharePoint On-Premise site collection and to show its structure (Subwebs, Lists, Libraries) in SPCoder's Explorerview. In order for this connector to be used, you have to run SPCoder on a machine that is part of SharePoint farm.
 
 ### Connecting
-You can connect to SharePoint site collection using SharePoint SSOM connector by entering the url to Explorerview address field, choosing "SharePoint server side" from combo box and clicking the Connect button.
-
-![Connect](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/explorer5.PNG)
+You can connect to SharePoint site collection using SharePoint SSOM connector by entering the url to Explorerview address field, choosing "SharePoint Server Side" from combo box and clicking the Connect button.
 
 The other way to connect to a SharePoint site collection is by calling the `main.Connect` method:
 
 ```csharp
-main.Connect("SP-site-url", "SharePoint server side");
+main.Connect("http://sp2013/", "SharePoint Server Side");
 ```
 
 ![CSOM Connector](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/sharepointcsomconnector3.PNG)
@@ -23,19 +21,35 @@ You can also add any list/library/subsite to the context simply by dragging and 
 You can then write your code to manipulate data in SharePoint:
 
 ```csharp
-context.Load(web, w => w.Url); 
-context.ExecuteQuery();
+//Example 1: write titles of all items to Output
+foreach( SPListItem item in list.Items)
+{
+    println(item["Title"]);
+}
 
-var coronaList = web.GetList(web.Url + "/Lists/Corona");  
-context.Load(coronaList);
-context.ExecuteQuery();
+//Example 2:
+Get all SharePoint 2013 Workflow subscriptions for SPWeb object
+//In order to use this, add this #r directive to the top of SPCoderImports.csx file:
+//#r "Microsoft.SharePoint.WorkflowServicesBase"
 
-CamlQuery query = CamlQuery.CreateAllItemsQuery();
-var coronaItems = coronaList.GetItems(query);
-coronaList.Context.Load(coronaItems, its => its.Include(item => item["ID"], 
-    item => item["TotalCases"], 
-    item => item["Title"]) );
-context.ExecuteQuery();
+var wsm           = new Microsoft.SharePoint.WorkflowServices.WorkflowServicesManager(web);
+var subscriptions = wsm.GetWorkflowSubscriptionService().EnumerateSubscriptions();
+foreach(var s in subscriptions)
+{
+    println(s.Name);
+}  
+//Example 3:
+//Display all subsites of site collection in output window:
+void PrintSubSites(SPWeb web, string ident)
+{
+    Console.WriteLine(ident + web.Title);
+    foreach (SPWeb subweb in web.Webs)
+    {
+        PrintSubSites(subweb, ident+"    ");
+    }
+}
+
+PrintSubSites(web, "");
 
 ```
 ### Actions
