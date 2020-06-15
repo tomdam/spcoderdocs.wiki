@@ -28,7 +28,7 @@ foreach( SPListItem item in list.Items)
 }
 
 //Example 2:
-Get all SharePoint 2013 Workflow subscriptions for SPWeb object
+//Get all SharePoint 2013 Workflow subscriptions for SPWeb object
 //In order to use this, add this #r directive to the top of SPCoderImports.csx file:
 //#r "Microsoft.SharePoint.WorkflowServicesBase"
 
@@ -42,7 +42,7 @@ foreach(var s in subscriptions)
 //Display all subsites of site collection in output window:
 void PrintSubSites(SPWeb web, string ident)
 {
-    Console.WriteLine(ident + web.Title);
+    println(ident + web.Title);
     foreach (SPWeb subweb in web.Webs)
     {
         PrintSubSites(subweb, ident+"    ");
