@@ -18,8 +18,8 @@
     * [File system](File-system-connector)
     * [Github](Github-connector)
     * [Webpage](Web-connector)
-    * [SharePoint SSOM](SharePoint-SSOM-connector)
     * [SharePoint CSOM](SharePoint-CSOM-connector)
+    * [SharePoint SSOM](SharePoint-SSOM-connector)
 * Examples
 	* [Welcome example](Welcome-example)
 	* [Corona example](Corona-example)
