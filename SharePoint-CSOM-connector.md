@@ -27,7 +27,7 @@ main.Connect("SP-On-Premise-site-url", "SharePoint Client FBA", "FBAusername", "
 
 ```
 
-![File system connector](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/sharepointcsomconnector2.png)
+![CSOM connector](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/sharepointcsomconnector2.PNG)
 
 ### Usage
 After the connection is made, SPCoder will add the Site collection object, Web object and ClientContext object to the Context window and name the variables `site`, `web` and `context`  (In case a variable with the same name already exists, it will append the number to the name, similar to `site1` or `site2`)
