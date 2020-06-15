@@ -2,7 +2,10 @@ SharePoint CSOM connector is a SPCoder module that can be used to connect to Sha
 
 ### Connecting
 You can connect to SharePoint site collection using SharePoint CSOM connector by entering the url to Explorerview address field, choosing one of the proposed ways for authentication and clicking the Connect button.
-The other way to connect to a folder/drive is by calling the `main.Connect` method:
+
+![Connect](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/explorer5.PNG)
+
+The other way to connect to a SharePoint site collection is by calling the `main.Connect` method:
 
 ```csharp
 main.Connect("SP-Online-site-url", "SharePoint Client O365", "sponlineemail", "sponlinepass");
@@ -22,13 +25,12 @@ main.Connect("SP-On-Premise-site-url", "SharePoint Client WIN", "ADusername", "A
 //FBA authentication
 main.Connect("SP-On-Premise-site-url", "SharePoint Client FBA", "FBAusername", "FBAPass");
 
-
 ```
 
-![File system connector](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/filesystemconnector2.png)
+![File system connector](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/sharepointcsomconnector2.png)
 
 ### Usage
-After the connection is made, SPCoder will add the root folder to the Context window and name the variable `directoryinfo` (In case the variable with the same name already exists, it will append the number to the name, similar to `directoryinfo1` or `directoryinfo2`)
+After the connection is made, SPCoder will add the Site collection object, Web object and ClientContext object to the Context window and name the variables `site`, `web` and `context`  (In case a variable with the same name already exists, it will append the number to the name, similar to `site1` or `site2`)
 
 ![File system 2](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/filesystemconnector3.png)
 
