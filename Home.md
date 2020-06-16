@@ -28,17 +28,17 @@ SPCoder contains different connectors (modules), so you can easily connect to th
 * Filesystem - get the content of a folder or a drive
 * Github repo - get the content of the Github repo master branch
 * Web page - download the web page and parse it's content
-* SharePoint on-premise (Server side object model) - work with SharePoint using SSOM
-* SharePoint on-premise (Client side object model) - Windows and FBA auth (work with SharePoint using CSOM)
-* SharePoint online (Client side object model) - Regular user and APP auth (work with SharePoint using CSOM)
+* SharePoint on-premise (Server side object model) - manage SharePoint using SSOM
+* SharePoint on-premise (Client side object model) - Windows and FBA auth (manage SharePoint using CSOM)
+* SharePoint online (Client side object model) - Regular user and APP auth (manage SharePoint using CSOM)
 
 Other connectors can be created and added to SPCoder. For instance one could easily create the Facebook connector using Facebook .net sdk, which could be used to connect to a Facebook account, get the list of friends, posts, images, etc.
 
 SPCoder has been successfully used in different scenarios, to list some:
 * Migration of large corporate Mediawiki site to SharePoint online
 * Migration of various File shares to SharePoint online
-* Migration of content from Alfresco to SharePoint 2016
-* Migration of content from SharePoint 2010/2013 to SharePoint 2016
+* Migration of content from Alfresco to SharePoint
+* Migration of content from SharePoint 2010/2013 to SharePoint 2016/online
 * Executing various post migration updates and checks
 * Creating complete structures of SharePoint sites, lists, pages
 * Implementing service for transfering data from IBM Informix db to external REST API
