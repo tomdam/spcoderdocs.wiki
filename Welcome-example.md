@@ -45,7 +45,7 @@ foreach(var f in folders)
 main.ShowProperties(folders, "folders");
 
 //We can view the variable folders in Describer window with this code
-main.ShowDescriber(folders, "folders");
+main.ShowDescriber("folders");
 
 //Or we can display the same variable in Grid Viewer:
 main.SpGrid.ShowExpressionInGrid("folders");
@@ -58,5 +58,4 @@ main.GenerateNewSourceTab("newCode.csx", sourceCode, null, "csx");
 
 //You can check out the "Corona" example, for more complex code samples that involve 
 //the use of multiple SPCoder connectors and external libraries
-
 ```
