@@ -19,7 +19,7 @@ main.Text = "Setting title from code";
 println(main.GetType())
 
 //Notice that there is no ; at the end of previous line, but it was executed without an error.
-//SPCoder checks the the "one liners" before execution, and appends semicolon if necessary
+//SPCoder checks the "one liners" before execution, and appends semicolon if necessary
 
 //If you try to execute the following line, you will get an error stating
 //error CS0027: Keyword 'this' is not available in the current context
