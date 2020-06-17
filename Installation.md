@@ -1,4 +1,4 @@
-SPCoder application does not need to be installed on a machine in order to run. You can download the zip package from Github repository, extract it to a folder (e.g. C:\SPCoder) and run the SPCoder.exe
+SPCoder application does not need to be installed on a machine in order to run. You can download the [zip package](https://github.com/tomdam/spcoder/raw/master/releases/2.2.0.0/SPCoder%202.2.0.0%20Release.zip) from Github repository, extract it to a folder (e.g. C:\SPCoder) and run the SPCoder.exe
 
 ### Build from source
 You can also build application from source code with following steps:
