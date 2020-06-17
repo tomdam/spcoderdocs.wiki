@@ -4,7 +4,7 @@ SPCoder application does not need to be installed on a machine in order to run. 
 You can also build application from source code with following steps:
 
 * Clone the repo https://github.com/tomdam/spcoder to your local machine
-* Open the src\SPCoder.2016.sln solution in Visual Studio 2017 or higher, build and run it
+* Open the src\SPCoder.sln solution in Visual Studio 2017 or higher, build and run it
 	* Visual Studio Community version or any paid version will work
 	* Make sure to enable getting the dependencies from nuget repository in VS if not already enabled
 
