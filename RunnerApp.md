@@ -10,6 +10,7 @@ The path to the default .csx file can be changed in `SPCoder.RunnerApp.exe.confi
 ```xml
 <appSettings>
     <add key="CodePath" value="Code\init.csx" />
+    <add key="WorkingDirectoryPath" value="{{WorkingDirectory}}" />
 </appSettings>
 ```
 
@@ -19,6 +20,7 @@ The recommended setup for RunnerApp is to use the default init.csx file, add the
 ```csharp
 //Here you can add references to other assemblies if necessary
 //#r "System.Data"
+//#r "{{WorkingDirectory}}\mycustomlibrary.dll"
 
 Console.WriteLine("init");
 
@@ -49,6 +51,8 @@ In the code above you can see the way of registering your code files for executi
 `FilesRegisteredForExecution` list.
 
 The default code.csx file contains just a Console.WriteLine call, so you can replace it with your own code that should do something useful.
+
+If you need to use current directory in your scripts, you can use the placeholder `{{WorkingDirectory}}` which will be replaced with full path of the application's working directory.
 
 ```csharp
 //here you can write your code 
